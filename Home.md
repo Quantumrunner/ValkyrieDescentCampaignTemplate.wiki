@@ -49,7 +49,7 @@ Any further translations of the template would be very much appreciated (please 
 ### Campaign Phase
 [[Images/CampaignPhase.png]]
 
-### Campaign Phase
+### City/ Shop
 [[Images/Shop.png]]
 
 ### Campaign End
