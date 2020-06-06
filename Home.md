@@ -10,23 +10,6 @@ If you only want to create single missions without any campaign overhead check o
   - [Table of contents](#table-of-contents)
   - [Template Content](#template-content)
   - [How to use this Template](#how-to-use-this-template)
-    - [Template Basics](#template-basics)
-      - [eventssettings.ini](#eventssettingsini)
-        - [Fame](#fame)
-        - [Gold, XP and restock](#gold-xp-and-restock)
-        - [Number of quests](#number-of-quests)
-          - [Quest logic](#quest-logic)
-        - [Campaign phase start](#campaign-phase-start)
-        - [Transition](#transition)
-      - [Images](#images)
-          - [Campaign Map Image](#campaign-map-image)
-      - [Mission rewards](#mission-rewards)
-    - [Template Advanced Logic](#template-advanced-logic)
-      - [Changing travel events](#changing-travel-events)
-      - [Adding more missions](#adding-more-missions)
-      - [Act 1 and Act 2 quests](#act-1-and-act-2-quests)
-      - [Changing shop logic](#changing-shop-logic)
-  - [Translations](#translations)
 
 ## Template Content
 The template contains logic for creating a Descent: Journeys in the Dark (Second Edition) campaign with 6 (or less) missions with the following content:
@@ -41,5 +24,5 @@ The template contains logic for creating a Descent: Journeys in the Dark (Second
 
 There are two different approaches to use this template:
 
-1. If you want to concentrate on creating missions content for a campaign everything is ready to go. In this case you only need to set some start parameters (see the [Template Basics](#template-basics) section below).
-2. If you want to change parts of the template (e.g. Travel events, Shop Items etc.) the [Template Advanced Logic](#template-advanced-logic) describes the parts of the template you have to edit.
+1. If you want to concentrate on creating missions content for a campaign everything is ready to go. In this case you only need to set some start parameters (see the [Basic Template Logic](#Basic-Template-Logic) section below).
+2. If you want to change parts of the template (e.g. Travel events, Shop Items etc.) the [Advanced Template Logic](#-advanced-template-logic) describes the parts of the template you have to edit.
