@@ -148,8 +148,3 @@ The shop is called from the following events in the `CP\events.ini` file:
 - `[EventCityELAct2]`
 
 If you want to add more or less items to the Shop you need to change the items added in these events:
-
-## Translations
-Checkout the [Translation](https://github.com/NPBruce/valkyrie/wiki/Translations#scenariosquests) sections of the valkyrie wiki for details how to translate the texts used in this template.
-
-Any further translations of the template would be very much appreciated (please open a ticket in the [issues](https://github.com/Quantumrunner/ValkyrieDescentCampaignTemplate/issues) section or create a pull request).
