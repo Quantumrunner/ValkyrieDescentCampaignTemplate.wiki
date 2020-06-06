@@ -1,5 +1,5 @@
 # Template Advanced Logic
-The following sections describe how to extend or replace the templates base logic. These steps are optional.
+The page describe how to extend or replace the templates base logic. These steps are optional.
 
 - [Template Advanced Logic](#template-advanced-logic)
   - [Changing Icons](#changing-icons)
