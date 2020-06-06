@@ -5,6 +5,8 @@ A lot of the campaign logic is based on the [Community Shadow Rune Project](http
 
 If you only want to create single missions without any campaign overhead check out the [Valkyrie Descent Mission Template](https://github.com/Quantumrunner/ValkyrieDescentMissionTemplate) project.
 
+## Basic Valkyrie Information
+
 For basic information how to create content for Valkyrie please check the [Valkyrie Wiki](https://github.com/NPBruce/valkyrie/wiki) or [this](https://www.youtube.com/watch?v=9X4OnSGBMlU&list=PLgmcMsrBEt8lA67zaVoUvi4wym-7vZYH_) video series.
 
 ## Template Content
