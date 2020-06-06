@@ -5,12 +5,6 @@ A lot of the campaign logic is based on the [Community Shadow Rune Project](http
 
 If you only want to create single missions without any campaign overhead check out the [Valkyrie Descent Mission Template](https://github.com/Quantumrunner/ValkyrieDescentMissionTemplate) project.
 
-## Table of contents
-- [Valkyrie Descent Campaign Template](#valkyrie-descent-campaign-template)
-  - [Table of contents](#table-of-contents)
-  - [Template Content](#template-content)
-  - [How to use this Template](#how-to-use-this-template)
-
 ## Template Content
 The template contains logic for creating a Descent: Journeys in the Dark (Second Edition) campaign with 6 (or less) missions with the following content:
 
