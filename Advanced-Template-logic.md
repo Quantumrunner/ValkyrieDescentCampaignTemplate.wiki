@@ -38,7 +38,7 @@ size=1
 
 If you want to use internal images from Road to legend it is easier to use the Valkyrie editor. Click at the image name in the image section to open an overview with all available build in images:
 
-[[ImagesChangeCityBackground.png]]
+[[Images/ChangeCityBackground.png]]
 
 
 ## Changing travel events
