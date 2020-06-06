@@ -1,6 +1,14 @@
 # Template Advanced Logic
 The following sections describe how to extend or replace the templates base logic. These steps are optional.
 
+## Changing Icons
+
+### Shop background
+
+### City Icon
+
+### Quest Icon
+
 ## Changing travel events
 Each quest currently has three travel steps. These travel steps are defined in the `CP\travel.ini` file. See the following example for details:
 
