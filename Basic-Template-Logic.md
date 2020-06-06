@@ -1,6 +1,18 @@
 # Template Basics
 This section describes which settings you need to change to make your campaign ready.
 
+- [Template Basics](#template-basics)
+  - [eventssettings.ini](#eventssettingsini)
+  - [Fame](#fame)
+    - [Gold, XP and restock](#gold-xp-and-restock)
+      - [Number of quests](#number-of-quests)
+        - [Quest logic](#quest-logic)
+      - [Campaign phase start](#campaign-phase-start)
+      - [Transition](#transition)
+    - [Images](#images)
+        - [Campaign Map Image](#campaign-map-image)
+    - [Mission rewards](#mission-rewards)
+
 ## eventssettings.ini
 All important settings for campain can be set in the `eventssettings.ini` file:
 

@@ -1,13 +1,40 @@
 # Template Advanced Logic
 The following sections describe how to extend or replace the templates base logic. These steps are optional.
 
-## Changing Icons
+- [Template Advanced Logic](#template-advanced-logic)
+  - [Changing Icons](#changing-icons)
+    - [City Icon](#city-icon)
+    - [Quest Icon](#quest-icon)
+  - [Shop background image](#shop-background-image)
+  - [Changing travel events](#changing-travel-events)
+  - [Adding more missions](#adding-more-missions)
+  - [Act 1 and Act 2 quests](#act-1-and-act-2-quests)
+  - [Changing shop logic](#changing-shop-logic)
 
-### Shop background
+## Changing Icons
+The template uses multiple icons (e.g. for quests and travel).
 
 ### City Icon
 
+For changing the icon used for the city change the line ``image`` for the ``[UICity]`` and ``[UICityStartGame]`` objects in the ``CP\ui.ini``-file. 
+
 ### Quest Icon
+
+For changing the icon used for the city change the line ``image=ImageQuestsVynelvale`` for the ``[UIQuest1]``-``[UIQuest1]`` objects in the ``CP\ui.ini``-file. 
+
+## Shop background image
+
+For changing the background image in the city/shop change line ``image=ImageStoryQuestIcon`` in the ``[UICityBg]``-object in the ``CP\ui.ini``-file. See example below using another image (e.g. ``Images\NewCityBackgroundImage.png``):
+
+```
+[UICityBg]
+xposition=0
+yposition=0
+display=false
+buttons=0
+image=/Images/NewCityBackgroundImage.png
+size=1
+```
 
 ## Changing travel events
 Each quest currently has three travel steps. These travel steps are defined in the `CP\travel.ini` file. See the following example for details:
