@@ -50,7 +50,9 @@ For details on the single quests and the finale (`01_Quest`-`06_Finale`) check t
 In the `[EventCampaignPhaseStartValue]` set the `%CampaignPhaseStart`-variable to 1 (use 0 to disable this) to start on the campaign map (e.g. because the heroes can go shopping first) instead of directly starting with the first mission.
 
 #### Transition
-If you want to show an event text that says that the will switch from act 1 to act 2 the variables in the `EventInitializeTransition]`-event. This event will also change the shop items so that only act 2 shop items appear.
+If you want to show an event text that says that the will switch from act 1 to act 2 (see image below) the variables in the `EventInitializeTransition]`-event. This event will also change the shop items so that only act 2 shop items appear.
+
+[[Images/Transition.png]]
 
 To enable the transition set `%TransitionEnabled` to 1. Furthermore set the `%TransitionAfterQuest`-variable to 1-5 to let the text appear **after** the specified mission.
 
