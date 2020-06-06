@@ -24,7 +24,7 @@ For changing the icon used for the city change the line ``image=ImageQuestsVynel
 
 ## Shop background image
 
-For changing the background image in the city/shop change line ``image=ImageStoryQuestIcon`` in the ``[UICityBg]``-object in the ``CP\ui.ini``-file. See example below using another image (e.g. ``Images\NewCityBackgroundImage.png``):
+For changing the background image in the city/shop change line ``image=ImageRiverWatchBackground`` in the ``[UICityBg]``-object in the ``CP\ui.ini``-file. See example below using another image (e.g. ``Images\NewCityBackgroundImage.png``):
 
 ```
 [UICityBg]
