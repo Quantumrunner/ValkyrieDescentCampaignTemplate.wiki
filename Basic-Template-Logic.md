@@ -1,5 +1,5 @@
 # Template Basics
-This section describes which settings you need to change to make your campaign ready.
+This page describes which settings you need to change to make your campaign ready.
 
 - [Template Basics](#template-basics)
   - [eventssettings.ini](#eventssettingsini)
