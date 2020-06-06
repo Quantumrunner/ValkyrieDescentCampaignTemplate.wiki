@@ -1,7 +1,7 @@
-### Template Advanced Logic
+# Template Advanced Logic
 The following sections describe how to extend or replace the templates base logic. These steps are optional.
 
-#### Changing travel events
+## Changing travel events
 Each quest currently has three travel steps. These travel steps are defined in the `CP\travel.ini` file. See the following example for details:
 
 ```
@@ -46,7 +46,7 @@ buttons=1
 event1=EventTravelEventWater
 ```
 
-#### Adding more missions
+## Adding more missions
 If you plan to add more than 6 missions to your campaign you need to change multiple events in the `CP\events.ini` and the `CP\travel.ini` file.
 
 The following events would be needed to add an additional 7th quest (which will be called quest 6 because the finale would be quest 7 in this example):
@@ -122,7 +122,7 @@ buttons=1
 event1=EventTravelEventWater
 ```
 
-#### Act 1 and Act 2 quests
+## Act 1 and Act 2 quests
 The template currently makes no differences between act 1 and act 2 quests. If you plan do create custom logic for the different acts you should use the two events prepared for this:
 
 ````
@@ -139,7 +139,7 @@ event1=
 
 Furthermore you need to call these events from the `[EventQuest1]-[EventQuest5]`-events (or any additional events).
 
-#### Changing shop logic
+## Changing shop logic
 The shop is called from the following events in the `CP\events.ini` file:
 
 - `[EventCity]`
