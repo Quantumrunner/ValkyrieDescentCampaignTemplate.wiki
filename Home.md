@@ -31,7 +31,8 @@ Checkout the [Translation](https://github.com/NPBruce/valkyrie/wiki/Translations
 Any further translations of the template would be very much appreciated (please open a ticket in the [issues](https://github.com/Quantumrunner/ValkyrieDescentCampaignTemplate/issues) section or create a pull request).
 
 ## Screenshots
-###Campaign Start
+
+### Campaign Start
 [[Images/CampaignStart.png]]
 
 ### Campaign Phase
