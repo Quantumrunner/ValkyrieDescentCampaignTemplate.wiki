@@ -13,7 +13,7 @@ If you only want to create single missions without any campaign overhead check o
   - [Screenshots](#screenshots)
     - [Campaign Start](#campaign-start)
     - [Campaign Phase](#campaign-phase)
-    - [Campaign Phase](#campaign-phase-1)
+    - [City / Shop](#campaign-phase-1)
     - [Campaign End](#campaign-end)
 
 ## Basic Valkyrie Information
@@ -49,7 +49,7 @@ Any further translations of the template would be very much appreciated (please 
 ### Campaign Phase
 [[Images/CampaignPhase.png]]
 
-### Campaign Phase
+### City / Shop
 [[Images/Shop.png]]
 
 ### Campaign End
