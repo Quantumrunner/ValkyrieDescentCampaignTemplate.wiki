@@ -44,9 +44,7 @@ Any further translations of the template would be very much appreciated (please 
 ## Screenshots
 
 ### Campaign Start
-
-![CampaignStart.png](\Images\CampaignStart.png)
-
+[[Images/CampaignStart.png]]
 
 ### Campaign Phase
 [[Images/CampaignPhase.png]]
@@ -56,4 +54,3 @@ Any further translations of the template would be very much appreciated (please 
 
 ### Campaign End
 [[Images/CampaignEnd.png]]
-
