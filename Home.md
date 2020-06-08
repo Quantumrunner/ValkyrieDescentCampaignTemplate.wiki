@@ -33,7 +33,7 @@ The template contains logic for creating a Descent: Journeys in the Dark (Second
 
 There are two different approaches to use this template:
 
-To use the template you need to download it and copy the `ValkyrieDescentCampaignTemplate`-folder to `C:\Users{YourUsername}\AppData\Roaming\Valkyrie\D2E\Editor`. Then all template files will appear in the template Valkyrie editor (see image below).
+To use the template you need to download it and copy the `ValkyrieDescentCampaignTemplate`-folder to `C:\Users{YourUsername}\AppData\Roaming\Valkyrie\D2E\Editor`. Then all template files will appear in the template Valkyrie "Quest Editor"-menu (see image below).
 
 ![](./Images/MissionOverview.png)
 
