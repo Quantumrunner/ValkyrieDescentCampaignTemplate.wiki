@@ -9,11 +9,12 @@ If you only want to create single missions without any campaign overhead check o
   - [Basic Valkyrie Information](#basic-valkyrie-information)
   - [Template Content](#template-content)
   - [How to use this Template](#how-to-use-this-template)
+    - [How to start](#how-to-start)
   - [Translations](#translations)
   - [Screenshots](#screenshots)
     - [Campaign Start](#campaign-start)
     - [Campaign Phase](#campaign-phase)
-    - [City / Shop](#campaign-phase-1)
+    - [City / Shop](#city--shop)
     - [Campaign End](#campaign-end)
 
 ## Basic Valkyrie Information
