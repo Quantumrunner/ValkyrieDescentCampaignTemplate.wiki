@@ -33,6 +33,8 @@ The template contains logic for creating a Descent: Journeys in the Dark (Second
 ## How to use this Template
 To use the template you need to download it and copy the `ValkyrieDescentCampaignTemplate`-folder to `C:\Users{YourUsername}\AppData\Roaming\Valkyrie\D2E\Editor`. Then all template files will appear in the template Valkyrie "Quest Editor"-menu (see image below).
 
+<img src="./Images/MissionOverview.png" data-canonical-src="../Images/MissionOverview.png" width="50%" height="50%" />
+
 ### Basic or advanced usage
 
 There are two different approaches to use this template:
@@ -40,7 +42,7 @@ There are two different approaches to use this template:
 1. If you want to concentrate on creating missions content for a campaign everything is ready to go. In this case you only need to set some start parameters (see the [[Basic Template Logic|Basic Template Logic]] page).
 2. If you want to change parts of the template (e.g. Travel events, Shop Items etc.) the [[Advanced Template Logic|Advanced Template logic]]-page describes the parts of the template you have to edit.
 
-<img src="./Images/MissionOverview.png" data-canonical-src="../Images/MissionOverview.png" width="50%" height="50%" />
+
 
 ## Translations
 Checkout the [Translation](https://github.com/NPBruce/valkyrie/wiki/Translations#scenariosquests) sections of the valkyrie wiki for details how to translate the texts used in this template.
