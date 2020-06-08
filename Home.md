@@ -44,6 +44,8 @@ Any further translations of the template would be very much appreciated (please 
 ## Screenshots
 
 ### Campaign Start
+![](./Images/CampaignStart.png)
+
 [[Images/CampaignStart.png]]
 
 ### Campaign Phase
