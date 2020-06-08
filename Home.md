@@ -9,7 +9,7 @@ If you only want to create single missions without any campaign overhead check o
   - [Basic Valkyrie Information](#basic-valkyrie-information)
   - [Template Content](#template-content)
   - [How to use this Template](#how-to-use-this-template)
-    - [Basic or advanced usage](#how-to-start)
+    - [Basic or advanced usage](#basic-or-advanced-usage)
   - [Translations](#translations)
   - [Screenshots](#screenshots)
     - [Campaign Start](#campaign-start)
