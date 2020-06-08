@@ -9,7 +9,7 @@ If you only want to create single missions without any campaign overhead check o
   - [Basic Valkyrie Information](#basic-valkyrie-information)
   - [Template Content](#template-content)
   - [How to use this Template](#how-to-use-this-template)
-    - [How to start](#how-to-start)
+    - [Basic or advanced usage](#how-to-start)
   - [Translations](#translations)
   - [Screenshots](#screenshots)
     - [Campaign Start](#campaign-start)
@@ -31,16 +31,13 @@ The template contains logic for creating a Descent: Journeys in the Dark (Second
 - English and german texts for all events
 
 ## How to use this Template
-
-There are two different approaches to use this template:
-
 To use the template you need to download it and copy the `ValkyrieDescentCampaignTemplate`-folder to `C:\Users{YourUsername}\AppData\Roaming\Valkyrie\D2E\Editor`. Then all template files will appear in the template Valkyrie "Quest Editor"-menu (see image below).
 
 ![](./Images/MissionOverview.png)
 
-### How to start
+### Basic or advanced usage
 
-Afterwards you can go on in two different ways:
+There are two different approaches to use this template:
 
 1. If you want to concentrate on creating missions content for a campaign everything is ready to go. In this case you only need to set some start parameters (see the [[Basic Template Logic|Basic Template Logic]] page).
 2. If you want to change parts of the template (e.g. Travel events, Shop Items etc.) the [[Advanced Template Logic|Advanced Template logic]]-page describes the parts of the template you have to edit.
