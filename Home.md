@@ -37,6 +37,8 @@ To use the template you need to download it and copy the `ValkyrieDescentCampaig
 
 ![](./Images/MissionOverview.png)
 
+### How to start
+
 Afterwards you can go on in two different ways:
 
 1. If you want to concentrate on creating missions content for a campaign everything is ready to go. In this case you only need to set some start parameters (see the [[Basic Template Logic|Basic Template Logic]] page).
