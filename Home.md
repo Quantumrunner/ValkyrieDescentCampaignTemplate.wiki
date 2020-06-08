@@ -46,13 +46,11 @@ Any further translations of the template would be very much appreciated (please 
 ### Campaign Start
 ![](./Images/CampaignStart.png)
 
-[[Images/CampaignStart.png]]
-
 ### Campaign Phase
-[[Images/CampaignPhase.png]]
+![](./Images/CampaignPhase.png)
 
 ### City / Shop
-[[Images/CampaignPhase.png]]
+![](./Images/Shop.png)
 
 ### Campaign End
 [[Images/CampaignEnd.png]]
