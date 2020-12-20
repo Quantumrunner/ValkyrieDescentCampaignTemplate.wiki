@@ -22,11 +22,11 @@ If you only want to create single missions without any campaign overhead check o
 For basic information how to create content for Valkyrie please check the [Valkyrie Wiki](https://github.com/NPBruce/valkyrie/wiki) or [this](https://www.youtube.com/watch?v=9X4OnSGBMlU&list=PLgmcMsrBEt8lA67zaVoUvi4wym-7vZYH_) video series.
 
 ## Template Content
-The template contains logic for creating a Descent: Journeys in the Dark (Second Edition) campaign with 6 (or less) missions with the following content:
+The template contains logic for creating a Descent: Journeys in the Dark (Second Edition) campaign with 10 (or less) missions with the following content:
 
 - A campaign start screen (for flavor text and images)
 - A campaign phase whith travel and city events
-- 6 pre defined mission templates (including a finale)
+- 10 pre defined mission templates (including a finale)
 - An campaign end (for flavor text and images)
 - English and german texts for all events
 
