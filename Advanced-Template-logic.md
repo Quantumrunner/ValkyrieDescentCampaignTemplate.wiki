@@ -87,12 +87,12 @@ event1=EventTravelEventWater
 ```
 
 ## Adding more missions
-If you plan to add more than 6 missions to your campaign you need to change multiple events in the `CP\events.ini` and the `CP\travel.ini` file.
+If you plan to add more than 10 missions to your campaign you need to change multiple events in the `CP\events.ini` and the `CP\travel.ini` file.
 
-The following events would be needed to add an additional 7th quest (which will be called quest 6 because the finale would be quest 7 in this example):
+The following events would be needed to add an additional 7th quest (which will be called quest 10 because the finale would be quest 11 in this example):
 ```
-[EventQuest6]
-vartests=VarOperation:%QuestAmountPlayed,==,%AmountQuest6 
+[EventQuest11]
+vartests=VarOperation:%QuestAmountPlayed,==,%AmountQuest11
 display=false
 buttons=1
 event1=EventAddAct1Quests
@@ -106,25 +106,25 @@ event1=EventAddFinaleQuest
 [EventAddAct1Quests]
 display=false
 buttons=1
-event1=EventAddQuest1 EventAddQuest2 EventAddQuest3 EventAddQuest4 EventAddQuest5 EventAddQuest6
+event1=EventAddQuest1 EventAddQuest2 EventAddQuest3 EventAddQuest4 EventAddQuest5 EventAddQuest6 EventAddQuest7 EventAddQuest8 EventAddQuest9 EventAddQuest10
 
-[EventAddQuest6]
-operations=PlacedQuest6,=,1
-vartests=VarOperation:%PlayedQuest6,==,0 VarTestsLogicalOperator:AND VarOperation:PlacedQuest6,==,0 VarTestsLogicalOperator:AND VarOperation:%QuestAmountPlayed,==,%AmountQuest6 
+[EventAddQuest11]
+operations=PlacedQuest11,=,1
+vartests=VarOperation:%PlayedQuest11,==,0 VarTestsLogicalOperator:AND VarOperation:PlacedQuest11,==,0 VarTestsLogicalOperator:AND VarOperation:%QuestAmountPlayed,==,%AmountQuest11 
 display=false
 buttons=1
 event1=
-add=UIQuest6
+add=UIQuest11
 
-[EventStartQuest6]
+[EventStartQuest11]
 vartests=VarOperation:TravelStepAmount,>=,3 
 display=false
 buttons=1
-event1=/06_Quest/quest.ini
+event1=/11_Quest/quest.ini
 audio=AudioQuestBegin
 
-[EventTravelQuest6]
-operations=TravelStepAmount,=,0 QuestSelectedQuest6,=,1
+[EventTravelQuest11]
+operations=TravelStepAmount,=,0 QuestSelectedQuest11,=,1
 display=false
 buttons=1
 event1=EventTravelEventLoop
@@ -134,29 +134,29 @@ audio=AudioButton1
 Furthermore you would need to add travel events in the `CP\travel.ini`:
 
 ```
-[EventTravelEventLoopQuest6]
-vartests=VarOperation:QuestSelectedQuest6,==,1 VarTestsLogicalOperator:AND VarOperation:AdditionalTravelEvents,==,0 
+[EventTravelEventLoopQuest11]
+vartests=VarOperation:QuestSelectedQuest11,==,1 VarTestsLogicalOperator:AND VarOperation:AdditionalTravelEvents,==,0 
 display=false
 buttons=1
-event1=EventTravelStep1Quest6 EventTravelStep2Quest6 EventTravelStep3Quest6 EventStartQuest6
+event1=EventTravelStep1Quest11 EventTravelStep2Quest11 EventTravelStep3Quest11 EventStartQuest11
 
-[EventTravelStep1Quest6]
-operations=TravelStep1Quest6,=,1 TravelStepAmount,+,1
-vartests=VarOperation:TravelStep1Quest6,==,0 VarTestsLogicalOperator:AND VarOperation:TravelStepAmount,==,0 
-display=false
-buttons=1
-event1=EventTravelEventRoad
-
-[EventTravelStep2Quest6]
-operations=TravelStep2Quest6,=,1 TravelStepAmount,+,1
-vartests=VarOperation:TravelStep2Quest6,==,0 VarTestsLogicalOperator:AND VarOperation:TravelStepAmount,==,1 
+[EventTravelStep1Quest11]
+operations=TravelStep1Quest11,=,1 TravelStepAmount,+,1
+vartests=VarOperation:TravelStep1Quest11,==,0 VarTestsLogicalOperator:AND VarOperation:TravelStepAmount,==,0 
 display=false
 buttons=1
 event1=EventTravelEventRoad
 
-[EventTravelStep3Quest6]
-operations=TravelStep3Quest6,=,1 TravelStepAmount,+,1
-vartests=VarOperation:TravelStep3Quest6,==,0 VarTestsLogicalOperator:AND VarOperation:TravelStepAmount,==,2 
+[EventTravelStep2Quest11]
+operations=TravelStep2Quest11,=,1 TravelStepAmount,+,1
+vartests=VarOperation:TravelStep2Quest11,==,0 VarTestsLogicalOperator:AND VarOperation:TravelStepAmount,==,1 
+display=false
+buttons=1
+event1=EventTravelEventRoad
+
+[EventTravelStep3Quest11]
+operations=TravelStep3Quest11,=,1 TravelStepAmount,+,1
+vartests=VarOperation:TravelStep3Quest11,==,0 VarTestsLogicalOperator:AND VarOperation:TravelStepAmount,==,2 
 display=false
 buttons=1
 event1=EventTravelEventWater
