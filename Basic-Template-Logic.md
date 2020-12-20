@@ -53,10 +53,10 @@ Furthermore the event contains the `$%fame` variable you which you need to set f
 The next important event is the `[EventInitializeGoldRestockAndAct]`-event. In this event you have to set the start gold (`$%gold`) and xp (`$%xp`) for the heroes. Furthermore you can set how often the heroes are able to restock (get new random items in the shop without waiting for the next mission, `%RestockAmount`). On top of that you can set the start act (only change this if you already want the heroes to start in act 2 with stronger monster, `%CurrentAct`).
 
 #### Number of quests
-In the `[EventInitializeNumberOfQuests]`-event you can set how many missions your campaign contains (`%NumberOfQuests`). If your campaign contains less than 6 missions you can delete the missions folders you don't need (Folders `02_Quest-05_Quest`).
+In the `[EventInitializeNumberOfQuests]`-event you can set how many missions your campaign contains (`%NumberOfQuests`). If your campaign contains less than 10 missions you can delete the missions folders you don't need (Folders `02_Quest-05_Quest`).
 
 ##### Quest logic
-For details on the single quests and the finale (`01_Quest`-`06_Finale`) check the [Valkyrie Descent Mission Template](https://github.com/Quantumrunner/ValkyrieDescentMissionTemplate) project.
+For details on the single quests and the finale (`01_Quest`-`10_Finale`) check the [Valkyrie Descent Mission Template](https://github.com/Quantumrunner/ValkyrieDescentMissionTemplate) project.
 
 #### Campaign phase start
 In the `[EventCampaignPhaseStartValue]` set the `%CampaignPhaseStart`-variable to 1 (use 0 to disable this) to start on the campaign map (e.g. because the heroes can go shopping first) instead of directly starting with the first mission.
